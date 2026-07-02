@@ -1,0 +1,16 @@
+import socket
+
+url = input("Enter URL: ")
+
+domain = url.replace("https://","")
+domain = domain.replace("http://","")
+domain = domain.split("/")[0]
+
+try:
+    ip = socket.gethostbyname(domain)
+
+    print("Domain Name :", domain)
+    print("IP Address  :", ip)
+
+except:
+    print("Invalid Domain")

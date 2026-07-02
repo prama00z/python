@@ -1,0 +1,16 @@
+import requests
+
+url = input("Enter URL : ")
+
+try:
+    r = requests.get(url)
+
+    print("Status Code :", r.status_code)
+
+    if r.status_code == 200:
+        print("Website Active")
+    else:
+        print("Website Not Active")
+
+except:
+    print("Invalid URL")
